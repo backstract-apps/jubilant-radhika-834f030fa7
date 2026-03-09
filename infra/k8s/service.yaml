@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: jubilant-radhika-834f030fa7-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: jubilant-radhika-834f030fa7
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
